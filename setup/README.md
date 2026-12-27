@@ -2,7 +2,7 @@
 # Mô phỏng và phân tích chu kỳ sống của một gói tin HTTP (Web) trong Cisco Packet Tracer
 
 - Sinh viên thực hiện: Lê Thị Ngọc Giàu (MSSV: 110124229)
-- Lớp: DA24TTD — Khoa Công nghệ Thông tin,  Đại học Trà Vinh
+- Lớp: DA24TTD — Khoa Công nghệ Thông tin, Trường Kỹ Thuật và Công Nghệ Đại học Trà Vinh
 - Giảng viên hướng dẫn: Huỳnh Văn Thanh
 - Liên hệ: Email: 110124229@st.tvu.edu.vn  Điện thoại: 0327727969
 - Repository:csn-da24ttd-lethingocgiau-http-packet-tracer
