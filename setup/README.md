@@ -6,4 +6,4 @@
   1. Mở cissco.pkt bằng Cisco Packet Tracer.
   2. Trên PC-Client, chạy ping 192.168.2.10.
   3. Mở Web Browser và truy cập http://192.168.2.10.
-  4. Chuyển sang chế độ **Simulation**, lọc `ARP,TCP, HTTP và quan sát luồng gói tin.
+  4. Chuyển sang chế độ **Simulation**, lọc ARP,TCP, HTTP và quan sát luồng gói tin.
