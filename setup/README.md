@@ -22,9 +22,9 @@ Tổng quan đề tài
  Hướng dẫn chạy và kiểm tra mô phỏng
 1. Mở tệp mô phỏng trong setup/ bằng Cisco Packet Tracer.
 2. Kiểm tra kết nối mạng cơ bản (ví dụ ping từ máy trạm đến máy chủ/gateway theo sơ đồ).
-3. Truy cập dịch vụ HTTP trên máy chủ mô phỏng và chuyển sang chế độ Simulation để lọc, theo dõi các gói tin ARP, TCP, `HTTP`.
+3. Truy cập dịch vụ HTTP trên máy chủ mô phỏng và chuyển sang chế độ Simulation để lọc, theo dõi các gói tin ARP, TCP,HTTP.
 4. Đối chiếu ảnh chụp và ghi chú với tài liệu trong thesis/doc/ và thesis/pdf/.
 
-## Tiến độ & nộp bài
-- Báo cáo tiến độ được cập nhật thường xuyên trong `progress-report/` kèm lịch sử commit.
-- Bản in quyển báo cáo tuân thủ quy định hình thức của Khoa (Times New Roman 13pt, giãn dòng 1.5, lề 2/2/3/1.5 cm, tham khảo IEEE).
+ Tiến độ & nộp bài
+- Báo cáo tiến độ được cập nhật thường xuyên trong progress-report/ kèm lịch sử commit.
+- Bản in quyển báo cáo tuân thủ quy định hình thức của Khoa .
