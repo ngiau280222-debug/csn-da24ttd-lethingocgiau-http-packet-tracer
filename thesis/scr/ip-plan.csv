@@ -1,1 +1,6 @@
-
+2. Quy hoạch IPv4 & địa chỉ MAC (ip-plan.csv)
+device,interface,ipv4,subnet_mask,default_gateway,dns_server,mac_address,role
+PC-Client,FastEthernet0,192.168.1.10,255.255.255.0,192.168.1.1,0.0.0.0,0001.4342.665C,Dau cuoi LAN 1
+Router R1,GigabitEthernet0/0,192.168.1.1,255.255.255.0,,,0001.6347.A401,Default Gateway LAN 1
+Router R1,GigabitEthernet0/1,192.168.2.1,255.255.255.0,,,0001.6347.A402,Default Gateway LAN 2
+Server-HTTP,FastEthernet0,192.168.2.10,255.255.255.0,192.168.2.1,0.0.0.0,00D0.FF1A.990A,May chu Web LAN 2
